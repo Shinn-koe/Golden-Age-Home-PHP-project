@@ -1,0 +1,110 @@
+.nav{
+    padding: 20px;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    font-family: 'Times New Roman', Times, serif;
+    
+    overflow-x: hidden;
+}
+
+.left{
+    display: block;
+    width: 50%;
+    margin: 2px;
+    text-align: center;
+
+    ;
+}
+.right{
+    display:block;
+    width: 50%;
+   
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    text-align: left;
+}
+.second{
+  
+    display: flex;
+    flex-direction: row;
+
+}
+.profile{
+    width: 65%;
+        height: 550px;
+        border-radius: 4px;
+        float: right;
+        margin-right: 60px;}
+
+.donate{
+    border-radius: 10px;
+    width: 180px;
+    height: 60px;
+    background-color:bisque;
+    font-style: bold;
+    font: 5px;
+    font-family: 'Times New Roman', Times, serif;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    flex-grow: 1;
+}
+    
+.donate:hover {
+    background-color: rgb(215, 162, 97);
+    
+} 
+
+.hand{
+    display: block;
+    width: 100%;
+    margin: 2px;
+    text-align: center;}
+
+    ;
+
+.heart{
+    width: 10px;
+    height: 5px;
+   
+}
+
+.give{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;height: 300px;
+    margin-top: 20px;
+    
+}
+.pay{
+    display: block;
+    width: 40%;
+    margin: 2px;
+    
+   
+}
+.images{
+    display: flex;
+    flex-direction: row;
+
+}
+
+.bank{
+    display: block;
+    width: 60%;
+    margin-left: 100px;
+    
+   
+}
+ .kwave{
+    display: flex;
+    flex-direction: row;
+   
+ }
